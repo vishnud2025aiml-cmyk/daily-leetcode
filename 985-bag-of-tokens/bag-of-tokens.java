@@ -16,7 +16,7 @@ class Solution {
                 r--;
             }
             else{
-                l++;
+                break;
             }
         }
         return score;
