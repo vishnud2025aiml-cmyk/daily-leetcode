@@ -1,6 +1,5 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        
         Arrays.sort(nums);
         int n=nums.length;
         long pro1=(long)nums[n-1]*nums[n-2];
@@ -29,6 +28,6 @@ class Solution {
 
         long val=Math.max(pro1,pro2);
         return Math.max(val,pro3);
-
     }
+    
 }
